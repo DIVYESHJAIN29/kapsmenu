@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAPS EGG ZONE</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fefefc;
+      font-family: 'Poppins', sans-serif;
+      color: #343a40;
+      padding-bottom: 40px;
+    }
+
+    .hero {
+      position: relative;
+      background: url('image/img.jpeg')
+        center/cover no-repeat;
+      padding: 130px 20px;
+      color: white;
+      text-align: center;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+      z-index: 1;
+    }
+    .hero h1, .hero p {
+      position: relative;
+      z-index: 2;
+      font-family: 'Playfair Display', serif;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    .menu-card {
+      background: #ffffff;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      border: 1px solid #e9ecef;
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+    }
+    .menu-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    }
+    .menu-card h4 {
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .price-group {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .price {
+      font-weight: 700;
+      color: #1e8449;
+    }
+
+    footer {
+      background: #e9ecef;
+      color: #343a40;
+      padding: 20px;
+      text-align: center;
+      font-weight: 600;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+      margin-top: 60px;
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>KAPS EGG ZONE</h1>
+    <p>Fresh • Delicious • Quality Ingredients</p>
+  </header>
+
+  <section class="container py-5">
+    <h2 class="text-center mb-5 fw-bold">Our Menu</h2>
+
+    <ul class="nav nav-tabs justify-content-center mb-5" id="menuTabs">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#starters">Starters</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#varieties">Varieties</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#rice">Rice & Mains</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#extras">Sides & Extras</button></li>
+    </ul>
+
+    <div class="tab-content">
+
+      <!-- ⭐ STARTERS ⭐ -->
+      <div class="tab-pane fade show active" id="starters">
+        <div class="row g-4">
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Boiled Egg</h4><div class="price-group"><span class="price">1 Egg ₹15</span></div></div></div>
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Boiled Salad</h4><div class="price-group"><span class="price">2 Eggs ₹40</span></div></div></div>
+
+          <div class="col-md-4 col-sm-6">
+            <div class="menu-card"><h4>Boiled Fry</h4>
+              <div class="price-group">
+                <span class="price">2 Eggs Oil ₹50</span>
+                <span class="price">2 Eggs Butter ₹70</span>
+                <span class="price">2 Eggs Oil + Cheese ₹70</span>
+                <span class="price">2 Eggs Butter + Cheese ₹90</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Bites</h4><div class="price-group"><span class="price">3 Eggs ₹120</span></div></div></div>
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Locho</h4><div class="price-group"><span class="price">₹100</span></div></div></div>
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Sandwich</h4><div class="price-group"><span class="price">₹130</span></div></div></div>
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Cutlets</h4><div class="price-group"><span class="price">₹40</span></div></div></div>
+
+        </div>
+      </div>
+
+      <!-- ⭐ VARIETIES ⭐ -->
+      <div class="tab-pane fade" id="varieties">
+        <div class="accordion" id="varietyAccordion">
+
+          <!-- 1 Egg -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#oneEgg">
+                Single Egg Specialties
+              </button>
+            </h2>
+            <div id="oneEgg" class="accordion-collapse collapse show" data-bs-parent="#varietyAccordion">
+              <div class="accordion-body">
+                <div class="row g-4">
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Omlet</h4><div class="price-group"><span class="price">Oil ₹40</span><span class="price">Butter ₹60</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Limbu Mari Omlet</h4><div class="price-group"><span class="price">Oil ₹40</span><span class="price">Butter ₹60</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Bhurji</h4><div class="price-group"><span class="price">Oil ₹60</span><span class="price">Butter ₹80</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Green Kheema</h4><div class="price-group"><span class="price">Oil ₹60</span><span class="price">Butter ₹80</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Red Kheema</h4><div class="price-group"><span class="price">Oil ₹60</span><span class="price">Butter ₹80</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Katki Kheema</h4><div class="price-group"><span class="price">Oil ₹60</span><span class="price">Butter ₹80</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Curry</h4><div class="price-group"><span class="price">Oil ₹60</span><span class="price">Butter ₹80</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Tomato Fry</h4><div class="price-group"><span class="price">Oil ₹60</span><span class="price">Butter ₹80</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Lasan Fry</h4><div class="price-group"><span class="price">Oil ₹70</span><span class="price">Butter ₹90</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Kachu Paku</h4><div class="price-group"><span class="price">Oil ₹70</span><span class="price">Butter ₹90</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Cheese Lachko</h4><div class="price-group"><span class="price">Oil ₹90</span><span class="price">Butter ₹110</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Cheese Goti Masala</h4><div class="price-group"><span class="price">Oil ₹90</span><span class="price">Butter ₹110</span></div></div></div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2 Eggs -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#twoEgg">
+                Double Egg Specialties
+              </button>
+            </h2>
+            <div id="twoEgg" class="accordion-collapse collapse" data-bs-parent="#varietyAccordion">
+              <div class="accordion-body">
+                <div class="row g-4">
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Green Gotala</h4><div class="price-group"><span class="price">Oil ₹100</span><span class="price">Butter ₹130</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Red Gotala</h4><div class="price-group"><span class="price">Oil ₹100</span><span class="price">Butter ₹130</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Australian Kheema</h4><div class="price-group"><span class="price">Oil ₹110</span><span class="price">Butter ₹140</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Malai Mari</h4><div class="price-group"><span class="price">Oil ₹110</span><span class="price">Butter ₹140</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Australian Fry</h4><div class="price-group"><span class="price">Oil ₹180</span><span class="price">Butter ₹210</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Rajwadi Tadka</h4><div class="price-group"><span class="price">Oil ₹180</span><span class="price">Butter ₹210</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Toofani</h4><div class="price-group"><span class="price">Oil ₹180</span><span class="price">Butter ₹210</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Cheese Golden Tikka</h4><div class="price-group"><span class="price">Oil ₹180</span><span class="price">Butter ₹210</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Hyderabad Green Tikka</h4><div class="price-group"><span class="price">Oil ₹180</span><span class="price">Butter ₹210</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Lahori</h4><div class="price-group"><span class="price">Oil ₹180</span><span class="price">Butter ₹210</span></div></div></div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Eggs -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#fourEgg">
+                Four Egg Delicacies
+              </button>
+            </h2>
+            <div id="fourEgg" class="accordion-collapse collapse" data-bs-parent="#varietyAccordion">
+              <div class="accordion-body">
+                <div class="row g-4">
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Cassata</h4><div class="price-group"><span class="price">Oil ₹300</span><span class="price">Butter ₹340</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Burfi</h4><div class="price-group"><span class="price">Oil ₹300</span><span class="price">Butter ₹340</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Kofta</h4><div class="price-group"><span class="price">Oil ₹300</span><span class="price">Butter ₹340</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Mountain</h4><div class="price-group"><span class="price">Oil ₹300</span><span class="price">Butter ₹340</span></div></div></div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5 Eggs -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#fiveEgg">
+                Five Egg Signature Dishes
+              </button>
+            </h2>
+            <div id="fiveEgg" class="accordion-collapse collapse" data-bs-parent="#varietyAccordion">
+              <div class="accordion-body">
+                <div class="row g-4">
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Tiranga</h4><div class="price-group"><span class="price">Oil ₹400</span><span class="price">Butter ₹450</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Salsa</h4><div class="price-group"><span class="price">Oil ₹400</span><span class="price">Butter ₹450</span></div></div></div>
+
+                  <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>South Tadka</h4><div class="price-group"><span class="price">Oil ₹400</span><span class="price">Butter ₹450</span></div></div></div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ⭐ RICE & MAINS ⭐ -->
+      <div class="tab-pane fade" id="rice">
+        <div class="row g-4 justify-content-center">
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Bhurji Pulav</h4><div class="price-group"><span class="price">Half ₹100</span><span class="price">Full ₹150</span></div></div></div>
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Egg Pulav</h4><div class="price-group"><span class="price">Half ₹100</span><span class="price">Full ₹150</span></div></div></div>
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Malai Pulav</h4><div class="price-group"><span class="price">₹170</span></div></div></div>
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Rice with Tomato Chutney</h4><div class="price-group"><span class="price">₹180</span></div></div></div>
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Dal Rice</h4><div class="price-group"><span class="price">₹180</span></div></div></div>
+
+        </div>
+      </div>
+
+      <!-- ⭐ EXTRAS ⭐ -->
+      <div class="tab-pane fade" id="extras">
+        <div class="row g-4 justify-content-center">
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Chutney</h4></div></div>
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Pau</h4></div></div>
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Roti</h4></div></div>
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Water Bottle</h4></div></div>
+
+          <div class="col-md-4 col-sm-6"><div class="menu-card"><h4>Cold Drinks</h4></div></div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ⭐⭐⭐ LOCATION SECTION ⭐⭐⭐ -->
+    <section class="container mt-5 mb-5">
+      <h2 class="text-center fw-bold mb-3">Our Location</h2>
+
+      <p class="text-center mb-4">
+        <a href="https://share.google/9b9HdHgGjKNyeKYFj" target="_blank"
+           style="font-weight:600; color:#1e8449; text-decoration:none;">
+          👉 Click here to open in Google Maps
+        </a>
+      </p>
+
+      <div style="border-radius: 20px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.119!2d72.8217!3d21.1702!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395f41%3A0xf0c!2sKAPS%20EGG%20ZONE!5e0!3m2!1sen!2sin!4v1700000000000"
+          width="100%"
+          height="350"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+
+  </section>
+
+ <footer class="text-center py-4 mt-4">
+  <p>KAPS EGG ZONE ©</p>
+
+  <p>
+    <i class="bi bi-telephone-fill" style="color:#1e842c; margin-right:6px;"></i>
+    <a href="tel:6351654040" style="color:#1e842c; text-decoration:none; font-weight:600;">
+      6351654040
+    </a>
+  </p>
+
+  <p>
+    <i class="bi bi-instagram" style="color:#1e842c; margin-right:6px;"></i>
+    <a href="https://www.instagram.com/kaps_egg_zone_20/" target="_blank" style="color:#1e842c; text-decoration:none; font-weight:600;">
+      @kaps_egg_zone_20
+    </a>
+  </p>
+</footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
